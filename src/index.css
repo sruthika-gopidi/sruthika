@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-void: #0B0B0C;
+  --color-steel: #8A8F98;
+  --color-bone: #F2F0EB;
+  --color-forge: #FF5A1F;
+}
+
+@layer base {
+  html {
+    background-color: #0B0B0C;
+    color: #F2F0EB;
+    font-family: "DM Sans", sans-serif;
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: #0B0B0C;
+    color: #F2F0EB;
+    overflow-x: hidden;
+    margin: 0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Barlow Condensed", sans-serif;
+    text-wrap: balance;
+  }
+}
+
+/* Hairline dark scrollbar — zero white flash */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(138, 143, 152, 0.35);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5A1F;
+}
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .line-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

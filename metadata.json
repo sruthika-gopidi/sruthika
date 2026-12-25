@@ -1,0 +1,6 @@
+{
+  "name": "Sruthika Reddy's Gym",
+  "description": "Private 3D strength sanctuary, Olympic weightlifting studio, athletic conditioning lab, and contrast recovery house in Jubilee Hills, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
